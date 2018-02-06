@@ -1,4 +1,4 @@
-## Preparing the changelog
+## Updating the changelog
 
 The changelog file was created to track changes in the nrfx project. Remember that this file is
 created for developers. Make it simple and clear.

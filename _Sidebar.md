@@ -10,5 +10,5 @@
 
 * [Contribution](Contribution)
 * [Git workflow](Git-workflow)
-* [Chagelog file changes](Changelog-changes)
+* [Updating the changelog](Updating-the-changelog)
 * [Commit message rules](Commit-message-rules)

@@ -6,5 +6,5 @@ To make development clear and consistent, we have set up a few rules.
 Please get familiar with them before creating pull requests. It will help us to merge your changes faster.
 
 * Check nrfx's [git workflow](Git-workflow).
-* Update the [CHANGELOG.md file](Changelog-changes).
-* Make sure your [commit messages](Commit-message-rules) meet the rules.
+* [Update](Updating-the-changelog) the CHANGELOG.md file.
+* Make sure your commit messages meet the [rules](Commit-message-rules).
