@@ -37,5 +37,7 @@ All notable changes to this project are documented in this file.
 ### Fixed
 - Fixed definitions related to compare channels in the TIMER HAL.
 
-## [1.0.0] - 2020-02-20
+## [1.2.3] - 2020-02-20
 ```
+### References
+* http://keepachangelog.com/
