@@ -1,19 +1,19 @@
 ## Git workflow
 
-Git workflow in the nrfx project is simple. New feature branches should be branched from the master
-branch and merge back to the master branch using pull requests. History is linear.
+The nrfx project follows a simple git workflow. New feature branches are branched from the master
+branch and merged back to the master branch using pull requests. History is linear.
 
-Please name branches starting from proper prefix to point which change will be intoduced:
- * feature/* - For new features or changes in existing code.
- * bugfix/* - For bugfixes in existing code.
+Name the branches starting from a proper prefix to indicate what kind of change is introduced:
+ * feature/* - For new features or changes in the existing code.
+ * bugfix/* - For bug fixes in the existing code.
 
 ### Working on branches
-There are few important rules to be fulfilled before merging back branch to the master branch.
+Before merging a branch back to the master branch, a few requirements must be met.
 
- * Be sure that CLA (Contributor License Agreement) was accepted.
- * Make commits clear and consistent. Please make sure that commit is well described and contains
- one logical change (see [Commit message rules](Commit-message-rules) for more). In case of having
- more commits connected to one logical change please squash them.
- * Rebase branch at the top of the master branch to be mergable. Upmerges are prohibited.
- * Introduce review changes in existing commits if possible. That changes have to be done using rebase
- interactive git function.
+ * Make sure that CLA (Contributor License Agreement) has been accepted.
+ * Make commits clear and consistent. Make sure that each commit is well-described and contains
+ one logical change (see [Commit message rules](Commit-message-rules) for more). If there are
+ more commits related to one logical change, squash them.
+ * Rebase the branch at the top of the master branch to be mergeable. Upmerges are prohibited.
+ * Avoid new commits for changes originating from reviews. If possible, use the interactive rebase 
+ function to introduce these changes into the existing commits.
