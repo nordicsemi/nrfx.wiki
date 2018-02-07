@@ -26,13 +26,13 @@ It can also speed up the review process and make it clearer for reviewers.
    * **Short subject message** - short description, subject, topic of done work written in
    imperative mood (spoken or written as if giving a command or instruction, see
    [https://chris.beams.io/posts/git-commit/#imperative](https://chris.beams.io/posts/git-commit/#imperative)).
-   Start it with the `EXT: ` prefix.
+   Please start the subject line with a prefix that identifies the subsystem being changed, followed by a colon.
    Examples of good commit messages:
-     *  EXT: Refactor SPI driver for readability
-     *  EXT: Add support for pca10040 board
-     *  EXT: Remove deprecated functions from SPI driver
-     *  EXT: Update SPI driver documentation
-     *  EXT: Add multiple transfer functionality to SPI driver
+     *  nrfx_spi: Refactor SPI driver for readability
+     *  boards: Add support for pca10040 board
+     *  nrf_spi: Remove deprecated functions from SPI hal
+     *  nrfx_spim: Update SPIM driver documentation
+     *  nrfx_spi: Add multiple transfer functionality to SPI driver
    * **One blank line** - a blank line to separate the topic of a commit from its body.
    * **A description of the change** - The body, main description of the commit.
    Explanation of what has been changed in the code and why. Lines should be wrapped to 72
@@ -42,16 +42,16 @@ Example of a good commit message, according to the above rules. This example is
 a nonsense commit, but shows how to properly construct a good and clear commit message:
 
 ```
-EXT: Remove deprecated functions from SPI driver
+nrfx_spi: Remove deprecated functions from SPI driver
 
-Remove nrf_drv_spi_xfer, nrf_drv_spi_start_task_get,
-nrf_drv_spi_end_event_get functions and related static functions.
-nrf_drv_spi_transfer function must be used instead of
-nrf_drv_spi_xfer. nrf_drv_spi_xfer was removed according to decision
+Remove nrfx_spi_xfer, nrfx_spi_start_task_get,
+nrfx_spi_end_event_get functions and related static functions.
+nrfx_spi_transfer function must be used instead of
+nrfx_spi_xfer. nrfx_spi_xfer was removed according to decision
 to not support legacy API.
 
-nrf_drv_spi_start_task_get and nrf_drv_spi_end_event_get
-functionalities were moved to nrf_drv_common module to support more
+nrfx_spi_start_task_get and nrfx_spi_end_event_get
+functionalities were moved to nrfx_common module to support more
 generic API and are not supported in this version.
 
 A side effect of these changes is speeding up interrupt handlers
