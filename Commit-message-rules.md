@@ -59,11 +59,6 @@ when using two serial peripherals. Benchmark results are as follows:
  - Two peripherals, 8 B, xfer function code - 250 us
  - Two peripherals, 8 B, transter function code - 190 us
 ```
-
-### Finishing your commit
-
-Remember to keep the changelog file up to date!
-
 ### References
 * http://who-t.blogspot.no/2009/12/on-commit-messages.html
 * https://chris.beams.io/posts/git-commit
