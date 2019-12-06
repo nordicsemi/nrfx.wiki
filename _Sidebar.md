@@ -12,3 +12,6 @@
 * [Git workflow](Git-workflow)
 * [Updating the changelog](Updating-the-changelog)
 * [Commit message rules](Commit-message-rules)
+
+# Migration notes
+* [nrfx 1.8.1 to 2.0.0](nrfx-1.8.1-to-2.0.0)
