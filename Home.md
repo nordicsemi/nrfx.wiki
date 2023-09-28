@@ -7,6 +7,7 @@ Welcome to the nrfx wiki!
 # Documentation
 
 * [Project documentation](nrfx-documentation)
+* [API change procedure](API-change-procedure)
 
 # Contributing
 
